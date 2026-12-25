@@ -1,11 +1,6 @@
-
-<p align="center">
-  <img src="./assets/absolxteansh-logo.png" alt="AbsolxteAnsh" width="100%" />
-</p>
-
 ## Tech Stack
 
-<table>
+<table border="0" cellspacing="0" cellpadding="12">
   <tr>
     <td align="left" valign="top">
       <h3>01 &nbsp; LANGUAGES</h3>
@@ -21,7 +16,6 @@
         <img src="./assets/icons/css.png" width="22" height="22" align="absmiddle" />&nbsp; <b>CSS</b>
       </p>
     </td>
-    <td width="60"></td>
     <td align="left" valign="top">
       <h3>02 &nbsp; FRONTEND</h3>
       <p align="left">
@@ -32,15 +26,26 @@
         <img src="./assets/icons/tailwind.png" width="22" height="22" align="absmiddle" />&nbsp; <b>Tailwind CSS</b>
       </p>
     </td>
-    <td width="60"></td>
     <td align="left" valign="top">
       <h3>03 &nbsp; ADOBE / AE</h3>
       <p align="left">
-        <code>&gt; ExtendScript</code>
+        <b>ExtendScript</b>
         <br /><br />
-        <code>&gt; CEP</code>
+        <b>CEP</b>
         <br /><br />
-        <code>&gt; After Effects SDK</code>
+        <b>After Effects SDK</b>
+      </p>
+    </td>
+    <td align="left" valign="top">
+      <h3>04 &nbsp; TOOLS</h3>
+      <p align="left">
+        <b>Git</b>
+        <br /><br />
+        <b>VS Code</b>
+        <br /><br />
+        <b>Node.js</b>
+        <br /><br />
+        <b>PowerShell</b>
       </p>
     </td>
   </tr>
