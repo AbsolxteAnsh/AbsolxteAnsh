@@ -39,13 +39,13 @@
     <td align="left" valign="top">
       <h3>04 &nbsp; TOOLS</h3>
       <p align="left">
-        <b>Git</b>
+        <img src="./assets/icons/git.png" width="22" height="22" align="absmiddle" />&nbsp; <b>Git</b>
         <br /><br />
-        <b>VS Code</b>
+        <img src="./assets/icons/vscode.png" width="22" height="22" align="absmiddle" />&nbsp; <b>VS Code</b>
         <br /><br />
-        <b>Node.js</b>
+        <img src="./assets/icons/nodejs.png" width="22" height="22" align="absmiddle" />&nbsp; <b>Node.js</b>
         <br /><br />
-        <b>PowerShell</b>
+        <img src="./assets/icons/powershell.png" width="22" height="22" align="absmiddle" />&nbsp; <b>PowerShell</b>
       </p>
     </td>
   </tr>
