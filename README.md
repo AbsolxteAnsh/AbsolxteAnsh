@@ -2,7 +2,8 @@
   <img src="./assets/nazuna-ascii.svg" alt="Nazuna ASCII" width="100%" />
 </p>
 <p align="center">
-  <img src="./assets/absolxteansh-intro.gif" alt="AbsolxteAnsh" width="100%" />
+  <img src="./assets/absolxteansh-intro.gif<img width="2168" height="725" alt="Absolxte Brush Script Logo" src="https://github.com/user-attachments/assets/126d3c44-2977-48e7-9903-66b0003d37b6" />
+" alt="AbsolxteAnsh" width="100%" />
 </p>
 
 ## Stack
