@@ -5,7 +5,7 @@
 
 ## Tech Stack
 
-### 01 &nbsp; LANGUAGES
+### &nbsp; LANGUAGES
 
 <p align="left">
   <img src="./assets/icons/typescript.png" width="22" height="22" align="absmiddle" />&nbsp; <b>TypeScript</b>
