@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/absolxteansh-logo.png" alt="AbsolxteAnsh" width="100%" />
+</p>
+
 ## Tech Stack
 
 <table border="0" cellspacing="0" cellpadding="12">
