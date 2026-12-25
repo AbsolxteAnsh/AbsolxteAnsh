@@ -12,9 +12,11 @@
   <img src="./assets/icons/rust.svg" width="36" height="36" />&nbsp;
   <img src="./assets/icons/react.svg" width="36" height="36" />&nbsp;
   <img src="./assets/icons/nodedotjs.svg" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/tauri.svg" width="36" height="36" />
+  <img src="./assets/icons/tauri.svg" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/html5.png" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/rust-logo.png" width="36" height="36" />
   <br />
   <sub>Python &middot; TypeScript &middot; JavaScript &middot; Rust</sub>
   <br />
-  <sub>React &middot; Node.js &middot; Tauri</sub>
+  <sub>React &middot; Node.js &middot; Tauri &middot; HTML5</sub>
 </p>
